@@ -4,12 +4,12 @@
         <title>PlateWatch</title>
         <item>
             <title>1.0</title>
-            <pubDate>Thu, 04 Jun 2026 10:15:40 +0200</pubDate>
+            <pubDate>Thu, 04 Jun 2026 11:28:01 +0200</pubDate>
             <sparkle:version>1</sparkle:version>
             <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/jomaugo/platewatch-appcast/releases/download/v1.0/PlateWatch-1.0.dmg" length="1787650" type="application/octet-stream" sparkle:edSignature="dyxhBstB7LdiNJ8hW8jxt4xUo2iFn1Rl96GYLaEQFqL223xS8VKQyTTQTG+isLkwEIOS5w21uHVldSLxv66NBg=="/>
+            <enclosure url="https://github.com/jomaugo/platewatch-appcast/releases/download/v1.0/PlateWatch-1.0.zip" length="1460687" type="application/octet-stream" sparkle:edSignature="kKK4qpoxNLm5KC6LTyhiBIkQzh5OTHQl1l/VPRXbyV+tgKoRATT0qrWl1yefPE+/hyFOYn/RrGulvm6j6ItUBw=="/>
         </item>
     </channel>
 </rss>
